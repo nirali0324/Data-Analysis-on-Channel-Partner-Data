@@ -1,0 +1,48 @@
+OrderNumber,Sales Channel,_SalesTeamID,_CustomerID,_StoreID,_ProductID,Order Quantity,Discount Applied,Unit Price,Unit Cost,Revenue,City Name,County,Population,Household Income,Median Income,StateCode,State,Region,Product Name
+SO - 000101,In-Store,6,15,259,12,5,0.075,1963.10,1001.18,9815.50,Birmingham,Shelby County/Jefferson County,212461,89972,31061,AL,Alabama,South,Cookware
+SO - 000102,Online,14,20,196,27,3,0.075,3939.60,3348.66,11818.80,Huntsville,Limestone County/Madison County,190582,78554,48775,AR,Arkansas,South,Photo Frames
+SO - 000103,Distributor,21,16,213,16,1,0.05,1775.50,781.22,1775.50,Mobile,Mobile County,194288,76170,38776,AZ,Arizona,West,Table Lamps
+SO - 000104,Wholesale,28,48,107,23,8,0.075,2324.90,1464.69,18599.20,Montgomery,Montgomery County,200602,79866,42927,CA,California,West,Serveware
+SO - 000105,Distributor,22,49,111,26,8,0.1,1822.40,1476.14,14579.20,Little Rock,Pulaski County,197992,79902,46085,CO,Colorado,West,Bathroom Furniture
+SO - 000106,Online,12,21,285,1,5,0.05,1038.50,446.56,5192.50,Chandler,Maricopa County,260828,88973,72695,CT,Connecticut,Northeast,Computers
+SO - 000107,In-Store,10,14,6,5,4,0.15,1192.60,536.67,4770.40,Gilbert,Maricopa County,247542,73617,82424,DC,District of Columbia,South,Dinnerware
+SO - 000108,In-Store,6,9,280,46,5,0.05,1815.70,1525.19,9078.50,Glendale,Maricopa County,240126,79152,46776,DE,Delaware,South,Cocktail Glasses
+SO - 000109,In-Store,4,9,299,47,4,0.3,3879.30,2211.20,15517.20,Mesa,Maricopa County,471825,168914,48809,FL,Florida,South,Baseball
+SO - 000110,In-Store,10,33,261,13,8,0.05,1956.40,1212.97,15651.20,Peoria,Maricopa County/Yavapai County,171237,58588,65314,GA,Georgia,South,Blankets
+SO - 000111,Distributor,23,21,17,38,6,0.1,201.00,124.62,1206.00,Phoenix,Maricopa County,1563025,525610,47326,HI,Hawaii,West,Ornaments
+SO - 000112,In-Store,10,21,152,40,5,0.15,6277.90,2762.28,31389.50,Scottsdale,Maricopa County,236839,102424,73288,IA,Iowa,Midwest,Dining Furniture
+SO - 000113,In-Store,4,36,317,39,5,0.05,1051.90,641.66,5259.50,Surprise,Maricopa County,128422,45054,59916,ID,Idaho,West,Bakeware
+SO - 000114,In-Store,8,17,291,32,6,0.15,254.60,216.41,1527.60,Tempe,Maricopa County,175826,64810,49012,IL,Illinois,Midwest,Mirrors
+SO - 000115,In-Store,9,32,138,6,6,0.15,3932.90,3146.32,23597.40,Tucson,Pima County,531641,206342,37149,IN,Indiana,Midwest,Outdoor Furniture
+SO - 000116,In-Store,5,11,354,25,3,0.05,1112.20,700.69,3336.60,Anaheim,Orange County,350742,99670,60752,KS,Kansas,Midwest,Stemware
+SO - 000117,In-Store,9,10,320,6,3,0.075,1239.50,904.84,3718.50,Antioch,Contra Costa County,110542,33718,64329,KY,Kentucky,South,Furniture Cushions
+SO - 000118,In-Store,8,30,21,3,4,0.1,984.90,393.96,3939.60,Bakersfield,Kern County,373640,112439,57095,LA,Louisiana,South,Basketball
+SO - 000119,In-Store,5,5,349,20,4,0.1,5581.10,4130.01,22324.40,Berkeley,Alameda County,120972,45917,66237,MA,Massachusetts,Northeast,Vanities
+SO - 000120,Online,14,23,134,24,4,0.05,3095.40,1795.33,12381.60,Burbank,Los Angeles County,105319,41361,66076,MD,Maryland,South,Bar Tools
+SO - 000121,Wholesale,25,46,193,33,4,0.4,2278.00,1754.06,9112.00,Carlsbad,San Diego County,113453,42791,90597,ME,Maine,Northeast,Floral
+SO - 000122,In-Store,2,14,282,1,7,0.075,991.60,654.46,6941.20,Chula Vista,San Diego County,265757,78066,65185,MI,Michigan,Midwest,Wine Storage
+SO - 000123,In-Store,7,40,20,35,2,0.2,3979.80,3064.45,7959.60,Clovis,Fresno County,104180,34512,62666,MN,Minnesota,Midwest,Accessories
+SO - 000124,Distributor,24,19,218,15,3,0.4,1969.80,866.71,5909.40,Concord,Contra Costa County,128667,45409,68318,MO,Missouri,Midwest,Wall Frames
+SO - 000125,In-Store,4,15,173,13,1,0.15,268.00,131.32,268.00,Corona,Riverside County,164226,48156,74149,MS,Mississippi,South,TV and video
+SO - 000126,Online,18,46,110,24,7,0.1,174.20,95.81,1219.40,Costa Mesa,Orange County,113204,40908,66459,MT,Montana,West,Candles
+SO - 000127,In-Store,7,32,229,46,3,0.075,2988.20,2510.09,8964.60,Daly City,San Mateo County,106562,31137,74449,NC,North Carolina,South,Wreaths
+SO - 000128,In-Store,9,32,238,36,4,0.05,3999.90,2679.93,15999.60,Downey,Los Angeles County,114219,32738,62897,ND,North Dakota,Midwest,Phones
+SO - 000129,Distributor,20,22,97,37,3,0.05,5976.40,2450.32,17929.20,East Los Angeles,Los Angeles County,127610,31400,38766,NE,Nebraska,Midwest,Pendants
+SO - 000130,In-Store,8,5,103,32,5,0.1,2901.10,2378.90,14505.50,El Cajon,San Diego County,103679,32564,45925,NH,New Hampshire,Northeast,Wall Coverings
+SO - 000131,In-Store,8,29,305,23,7,0.075,6076.90,2734.61,42538.30,Elk Grove,Sacramento County,166913,49316,79487,NJ,New Jersey,Northeast,Candleholders
+SO - 000132,Online,13,35,303,14,7,0.2,5735.20,4186.70,40146.40,El Monte,Los Angeles County,116732,30752,38085,NM,New Mexico,West,Vases
+SO - 000133,Online,19,46,217,7,3,0.1,3919.50,2077.34,11758.50,Escondido,San Diego County,151451,45041,50899,NV,Nevada,West,Outdoor Decor
+SO - 000134,Online,17,42,362,46,1,0.05,6083.60,3832.67,6083.60,Fairfield,Solano County,112970,34623,67364,NY,New York,Northeast,Bedroom Furniture
+SO - 000135,Wholesale,26,2,335,40,5,0.075,2566.10,1642.30,12830.50,Fontana,San Bernardino County,207460,49975,64824,OH,Ohio,Midwest,Table Linens
+SO - 000136,Distributor,22,28,84,38,2,0.075,2278.00,1093.44,4556.00,Fremont,Alameda County,232206,72684,105355,OK,Oklahoma,South,Clocks
+SO - 000137,In-Store,7,46,256,1,1,0.075,261.30,120.20,261.30,Fresno,Fresno County,520052,161914,41531,OR,Oregon,West,Platters
+SO - 000138,Online,12,22,360,17,8,0.05,998.30,698.81,7986.40,Fullerton,Orange County,140847,45031,65974,PA,Pennsylvania,Northeast,Wardrobes
+SO - 000139,In-Store,4,34,90,40,6,0.2,3497.40,1958.54,20984.40,Garden Grove,Orange County,175393,46998,58449,RI,Rhode Island,Northeast,Floor Lamps
+SO - 000140,In-Store,9,26,196,25,4,0.05,1132.30,486.89,4529.20,Glendale,Los Angeles County,201020,71498,52574,SC,South Carolina,South,Rugs
+SO - 000141,In-Store,7,26,40,2,7,0.05,2405.30,1587.50,16837.10,Hayward,Alameda County,158289,46713,65096,SD,South Dakota,Midwest,Collectibles
+SO - 000142,Distributor,24,24,367,3,8,0.05,5701.70,3249.97,45613.60,Huntington Beach,Orange County,201899,74460,83252,TN,Tennessee,South,Bean Bags
+SO - 000143,Distributor,25,18,249,34,1,0.2,2452.20,1446.80,2452.20,Inglewood,Los Angeles County,111666,36667,42044,TX,Texas,South,Festive
+SO - 000144,In-Store,11,21,6,11,3,0.05,3095.40,2012.01,9286.20,Irvine,Orange County,256927,87235,92278,UT,Utah,West,Pillows
+SO - 000145,Online,15,14,212,8,4,0.4,3865.90,2164.90,15463.60,Jurupa Valley,Riverside County,100314,24839,57749,VA,Virginia,South,Home Fragrances
+SO - 000146,Distributor,23,3,37,11,8,0.1,2304.80,1382.88,18438.40,Lancaster,Los Angeles County,161103,47427,47225,WA,Washington,West,Sculptures
+SO - 000147,Online,17,13,38,35,3,0.05,3195.90,1470.11,9587.70,Long Beach,Los Angeles County,474140,164406,52783,WI,Wisconsin,Midwest,Audio
